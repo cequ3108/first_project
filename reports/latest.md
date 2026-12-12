@@ -1,6 +1,6 @@
 # 遠雄北府苑、西門大院、遠雄新源邸、國泰文海硯、國泰磐耘、允將海安、國泰文林硯、藏美表參道、遠雄頂美、富立真邦、富立和築、國城定潮 每日盯盤
 
-- 產出時間（台灣）：**2026-12-11 17:02**
+- 產出時間（台灣）：**2026-12-12 17:02**
 - 社區數：**12**
 
 ## 一、有沒有掉入便宜價
@@ -21,9 +21,9 @@
 
 ### 允將海安
 
-今日新掉入合理價：
+原本就在合理價內：
 
-- **23F/24F／3房／52.61坪** 開價 **1988萬**，便宜價 1980萬，合理價 2100萬，平價 2220萬（次頂樓三房）　[21069586](https://sale.591.com.tw/home/house/detail/2/21069586.html)、[21122907](https://sale.591.com.tw/home/house/detail/2/21122907.html)、[21129597](https://sale.591.com.tw/home/house/detail/2/21129597.html)、[21280473](https://sale.591.com.tw/home/house/detail/2/21280473.html)、[25694112](https://sale.591.com.tw/home/house/detail/2/25694112.html)、[21359519](https://sale.591.com.tw/home/house/detail/2/21359519.html)
+- **23F/24F／3房／52.62坪** 開價 **1988萬**，便宜價 1980萬，合理價 2100萬，平價 2220萬（次頂樓三房）　[21122907](https://sale.591.com.tw/home/house/detail/2/21122907.html)、[21129597](https://sale.591.com.tw/home/house/detail/2/21129597.html)、[21280473](https://sale.591.com.tw/home/house/detail/2/21280473.html)、[25694437](https://sale.591.com.tw/home/house/detail/2/25694437.html)、[21359519](https://sale.591.com.tw/home/house/detail/2/21359519.html)、[21410934](https://sale.591.com.tw/home/house/detail/2/21410934.html)
 
 ### 藏美表參道
 
@@ -45,15 +45,15 @@
 
 - **10F/41F／開放式格局／103.78坪** 開價 **5088萬**，便宜價 4740萬，合理價 5150萬，平價 5560萬（中低樓含平車，對115-07 18F 118坪5088（扣車約45萬／坪））　[21085045](https://sale.591.com.tw/home/house/detail/2/21085045.html)、[21095194](https://sale.591.com.tw/home/house/detail/2/21095194.html)、[21099685](https://sale.591.com.tw/home/house/detail/2/21099685.html)、[21109437](https://sale.591.com.tw/home/house/detail/2/21109437.html)、[21131063](https://sale.591.com.tw/home/house/detail/2/21131063.html)、[21230052](https://sale.591.com.tw/home/house/detail/2/21230052.html)
 - **14F/41F／開放式格局／114.42坪** 開價 **5588萬**，便宜價 5263萬，合理價 5721萬，平價 6179萬（帶狀估價（mid））　[21104098](https://sale.591.com.tw/home/house/detail/2/21104098.html)、[21106787](https://sale.591.com.tw/home/house/detail/2/21106787.html)、[21247270](https://sale.591.com.tw/home/house/detail/2/21247270.html)、[21353748](https://sale.591.com.tw/home/house/detail/2/21353748.html)、[21380241](https://sale.591.com.tw/home/house/detail/2/21380241.html)、[21403783](https://sale.591.com.tw/home/house/detail/2/21403783.html)
-- **16F/41F／3房／121.65坪** 開價 **5999萬**，便宜價 5800萬，合理價 6380萬，平價 6800萬（中樓三連號大平車，對115-06 27F 126坪6350）　[20900869](https://sale.591.com.tw/home/house/detail/2/20900869.html)、[21091173](https://sale.591.com.tw/home/house/detail/2/21091173.html)、[21224946](https://sale.591.com.tw/home/house/detail/2/21224946.html)、[21270956](https://sale.591.com.tw/home/house/detail/2/21270956.html)、[21399057](https://sale.591.com.tw/home/house/detail/2/21399057.html)
+- **16F/41F／3房／121.65坪** 開價 **5999萬**，便宜價 5800萬，合理價 6380萬，平價 6800萬（中樓三連號大平車，對115-06 27F 126坪6350）　[20900869](https://sale.591.com.tw/home/house/detail/2/20900869.html)、[21091173](https://sale.591.com.tw/home/house/detail/2/21091173.html)、[21224946](https://sale.591.com.tw/home/house/detail/2/21224946.html)、[21270956](https://sale.591.com.tw/home/house/detail/2/21270956.html)、[21399057](https://sale.591.com.tw/home/house/detail/2/21399057.html)、[25685290](https://sale.591.com.tw/home/house/detail/2/25685290.html)
 - **17F/41F／開放式格局／133.03坪** 開價 **6680萬**，便宜價 6380萬，合理價 6780萬，平價 7180萬（中高樓雙連號平車毛胚，不加裝潢；對115-01 17F 112坪6138）　[21093065](https://sale.591.com.tw/home/house/detail/2/21093065.html)、[21109492](https://sale.591.com.tw/home/house/detail/2/21109492.html)、[21320749](https://sale.591.com.tw/home/house/detail/2/21320749.html)
 
 ## 三、今日降價
 
 ### 遠雄北府苑
 
-- **4F/15F／3房／42.48坪** 開價 **1898萬**　591已降100萬（1998→1898）　[21064174](https://sale.591.com.tw/home/house/detail/2/21064174.html)、[21067051](https://sale.591.com.tw/home/house/detail/2/21067051.html)、[21173018](https://sale.591.com.tw/home/house/detail/2/21173018.html)、[21200228](https://sale.591.com.tw/home/house/detail/2/21200228.html)、[21210926](https://sale.591.com.tw/home/house/detail/2/21210926.html)、[21212323](https://sale.591.com.tw/home/house/detail/2/21212323.html)
-- **10F/15F／2+1房／42.49坪** 開價 **1993萬**　591已降105萬（2098→1993）　[21062655](https://sale.591.com.tw/home/house/detail/2/21062655.html)、[21063032](https://sale.591.com.tw/home/house/detail/2/21063032.html)、[21091207](https://sale.591.com.tw/home/house/detail/2/21091207.html)、[21162569](https://sale.591.com.tw/home/house/detail/2/21162569.html)、[21209147](https://sale.591.com.tw/home/house/detail/2/21209147.html)、[21213914](https://sale.591.com.tw/home/house/detail/2/21213914.html)
+- **4F/15F／3房／42.48坪** 開價 **1898萬**　591已降100萬（1998→1898）　[21173018](https://sale.591.com.tw/home/house/detail/2/21173018.html)、[21200228](https://sale.591.com.tw/home/house/detail/2/21200228.html)、[21210926](https://sale.591.com.tw/home/house/detail/2/21210926.html)、[21212323](https://sale.591.com.tw/home/house/detail/2/21212323.html)、[21227689](https://sale.591.com.tw/home/house/detail/2/21227689.html)、[21235356](https://sale.591.com.tw/home/house/detail/2/21235356.html)
+- **10F/15F／2+1房／42.49坪** 開價 **1993萬**　591已降105萬（2098→1993）　[21091207](https://sale.591.com.tw/home/house/detail/2/21091207.html)、[21162569](https://sale.591.com.tw/home/house/detail/2/21162569.html)、[21209147](https://sale.591.com.tw/home/house/detail/2/21209147.html)、[21213914](https://sale.591.com.tw/home/house/detail/2/21213914.html)、[21218497](https://sale.591.com.tw/home/house/detail/2/21218497.html)、[21219563](https://sale.591.com.tw/home/house/detail/2/21219563.html)
 
 ### 遠雄新源邸
 
@@ -61,11 +61,11 @@
 
 ### 允將海安
 
-- **23F/24F／3房／52.61坪** 開價 **1988萬**　591已降150萬（2138→1988）；較昨日降198萬（2186→1988）　[21069586](https://sale.591.com.tw/home/house/detail/2/21069586.html)、[21122907](https://sale.591.com.tw/home/house/detail/2/21122907.html)、[21129597](https://sale.591.com.tw/home/house/detail/2/21129597.html)、[21280473](https://sale.591.com.tw/home/house/detail/2/21280473.html)、[25694112](https://sale.591.com.tw/home/house/detail/2/25694112.html)、[21359519](https://sale.591.com.tw/home/house/detail/2/21359519.html)
+- **23F/24F／3房／52.62坪** 開價 **1988萬**　591已降150萬（2138→1988）　[21122907](https://sale.591.com.tw/home/house/detail/2/21122907.html)、[21129597](https://sale.591.com.tw/home/house/detail/2/21129597.html)、[21280473](https://sale.591.com.tw/home/house/detail/2/21280473.html)、[25694437](https://sale.591.com.tw/home/house/detail/2/25694437.html)、[21359519](https://sale.591.com.tw/home/house/detail/2/21359519.html)、[21410934](https://sale.591.com.tw/home/house/detail/2/21410934.html)
 
 ### 藏美表參道
 
-- **16F/20F／3房／36.29坪** 開價 **1650萬**　591已降138萬（1788→1650）　[21105036](https://sale.591.com.tw/home/house/detail/2/21105036.html)、[21169717](https://sale.591.com.tw/home/house/detail/2/21169717.html)、[21195487](https://sale.591.com.tw/home/house/detail/2/21195487.html)、[25604501](https://sale.591.com.tw/home/house/detail/2/25604501.html)
+- **16F/20F／3房／36.29坪** 開價 **1650萬**　591已降138萬（1788→1650）　[21105036](https://sale.591.com.tw/home/house/detail/2/21105036.html)、[21169717](https://sale.591.com.tw/home/house/detail/2/21169717.html)、[21195487](https://sale.591.com.tw/home/house/detail/2/21195487.html)
 
 ### 遠雄頂美
 
@@ -77,7 +77,7 @@
 
 ## 四、遠雄北府苑｜開價／便宜價／合理價／平價
 
-遠雄北府苑：在售 51 則，去重後 **6** 戶。2 房與 3 房同一張表。
+遠雄北府苑：在售 51 則，去重後 **7** 戶。2 房與 3 房同一張表。
 來源：[https://market.591.com.tw/102191/sale](https://market.591.com.tw/102191/sale)
 
 | 戶 | 格局 | 樓層 | 坪數 | 開價 | 便宜價 | 合理價 | 平價 | 超出合理 | 降價 |
@@ -85,6 +85,7 @@
 | 10F-34.84-2房 | 2房 | 10F/15F | 34.84 | 1498 | 1320 | 1380 | 1420 | +118 | 未見 |
 | 4F-42.48-3房 | 3房 | 4F/15F | 42.48 | 1898 | 1720 | 1820 | 1900 | +78 | 591已降100萬（1998→1898） |
 | 10F-42.49-2+1房 | 2+1房 | 10F/15F | 42.49 | 1993 | 1770 | 1870 | 1960 | +123 | 591已降105萬（2098→1993） |
+| 2F-42.76-2+1房 | 2+1房 | 2F/15F | 42.76 | 1998 | 1732 | 1830 | 1911 | +168 | 未見 |
 | 2F-45.12-2+1房 | 2+1房 | 2F/14F | 45.12 | 2088 | 1720 | 1820 | 1900 | +268 | 未見 |
 | 9F-51.86-3房 | 3房 | 9F/14F | 51.86 | 2398 | 2070 | 2180 | 2280 | +218 | 未見 |
 | 13F-51.92-4房 | 4房 | 13F/14F | 51.92 | 2588 | 2072 | 2181 | 2284 | +407 | 未見 |
@@ -100,13 +101,13 @@
 
 ## 六、遠雄新源邸｜開價／便宜價／合理價／平價
 
-遠雄新源邸：在售 14 則，去重後 **6** 戶。2 房與 3 房同一張表。
+遠雄新源邸：在售 13 則，去重後 **6** 戶。2 房與 3 房同一張表。
 來源：[https://market.591.com.tw/39785/sale](https://market.591.com.tw/39785/sale)
 
 | 戶 | 格局 | 樓層 | 坪數 | 開價 | 便宜價 | 合理價 | 平價 | 超出合理 | 降價 |
 |---|---|---|---:|---:|---:|---:|---:|---:|---|
 | 3F-28.93-2房 | 2房 | 3F/24F | 28.93 | 1188 | 1079 | 1157 | 1201 | +31 | 591已降50萬（1238→1188） |
-| 6F-28.96-2房 | 2房 | 6F/24F | 28.96 | 1198 | 1080 | 1160 | 1200 | +38 | 未見 |
+| 6F-28.95-2房 | 2房 | 6F/24F | 28.95 | 1198 | 1080 | 1160 | 1200 | +38 | 未見 |
 | 18F-39.05-2房 | 2房 | 18F/24F | 39.05 | 1650 | 1425 | 1503 | 1562 | +147 | 未見 |
 | 17F-49.77-2房 | 2房 | 17F/24F | 49.77 | 1988 | 1820 | 1920 | 1990 | +68 | 未見 |
 | 4F-49.72-3房 | 3房 | 4F/24F | 49.72 | 2188 | 1780 | 1880 | 1980 | +308 | 未見 |
@@ -134,14 +135,14 @@
 
 ## 九、允將海安｜開價／便宜價／合理價／平價
 
-允將海安：在售 20 則，去重後 **7** 戶。2 房與 3 房同一張表。
+允將海安：在售 19 則，去重後 **7** 戶。2 房與 3 房同一張表。
 來源：[https://market.591.com.tw/3694974/sale](https://market.591.com.tw/3694974/sale)
 
 | 戶 | 格局 | 樓層 | 坪數 | 開價 | 便宜價 | 合理價 | 平價 | 超出合理 | 降價 |
 |---|---|---|---:|---:|---:|---:|---:|---:|---|
 | 14F-31.48-2房 | 2房 | 14F/24F | 31.48 | 1268 | — | — | — | — | 未見 |
 | 4F-48.85-2+1房 | 2+1房 | 4F/24F | 48.85 | 1698 | 1580 | 1660 | 1720 | +38 | 未見 |
-| 23F-52.61-3房 | 3房 | 23F/24F | 52.61 | 1988 | 1980 | 2100 | 2220 | -112 | 591已降150萬（2138→1988）；較昨日降198萬（2186→1988） |
+| 23F-52.62-3房 | 3房 | 23F/24F | 52.62 | 1988 | 1980 | 2100 | 2220 | -112 | 591已降150萬（2138→1988） |
 | 17F-52.61-3房 | 3房 | 17F/24F | 52.61 | 2158 | 1762 | 1894 | 1999 | +264 | 未見 |
 | 22F-53.11-3房 | 3房 | 22F/24F | 53.11 | 2158 | 1920 | 2040 | 2140 | +118 | 未見 |
 | 7F-55.62-4房 | 4房 | 7F/24F | 55.62 | 2268 | 1980 | 2120 | 2240 | +148 | 未見 |
@@ -177,7 +178,7 @@
 
 ## 十二、遠雄頂美｜開價／便宜價／合理價／平價
 
-遠雄頂美：在售 21 則，去重後 **4** 戶。2 房與 3 房同一張表。
+遠雄頂美：在售 23 則，去重後 **6** 戶。2 房與 3 房同一張表。
 來源：[https://market.591.com.tw/101914/sale](https://market.591.com.tw/101914/sale)
 
 | 戶 | 格局 | 樓層 | 坪數 | 開價 | 便宜價 | 合理價 | 平價 | 超出合理 | 降價 |
@@ -185,7 +186,9 @@
 | 21F-34.67-2房 | 2房 | 21F/22F | 34.67 | 1498 | 1255 | 1335 | 1397 | +163 | 未見 |
 | 6F-46.08-2+1房 | 2+1房 | 6F/22F | 46.08 | 1717 | 1604 | 1687 | 1760 | +30 | 591已降483萬（2200→1717） |
 | 7F-47.18-3房 | 3房 | 7F/22F | 47.18 | 1788 | 1620 | 1720 | 1780 | +68 | 未見 |
+| 11F-47.18-2房 | 2房 | 11F/22F | 47.18 | 1830 | 1642 | 1727 | 1802 | +103 | 未見 |
 | 18F-47.20-3房 | 3房 | 18F/22F | 47.20 | 1868 | 1720 | 1820 | 1900 | +48 | 未見 |
+| 22F-47.20-2房 | 2房 | 22F/22F | 47.20 | 2366 | 1780 | 1900 | 2020 | +466 | 未見 |
 
 單位：萬、含車（若該則標含車位）。超出合理 = 開價 − 合理價。
 
