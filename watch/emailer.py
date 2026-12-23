@@ -2,12 +2,24 @@
 
 from __future__ import annotations
 
+import ipaddress
+import json
 import os
 import re
 import smtplib
+import socket
+import ssl
+import urllib.request
 from email.mime.multipart import MIMEMultipart
 from email.mime.text import MIMEText
 from html import escape
+
+# Cursor/WARP intercepts these ranges; TCP connects but SMTP banner is empty.
+_HIJACK_NETS = (ipaddress.ip_network("198.18.0.0/15"),)
+_DOH_URLS = (
+    "https://cloudflare-dns.com/dns-query?name={host}&type=A",
+    "https://dns.google/resolve?name={host}&type=A",
+)
 
 
 def mail_config(default_to: str = "") -> dict[str, str]:
@@ -89,6 +101,101 @@ def require_email_ready(default_to: str = "") -> dict[str, str]:
     return cfg
 
 
+def ip_dns_hijacked(ip: str) -> bool:
+    try:
+        addr = ipaddress.ip_address(ip)
+    except ValueError:
+        return False
+    return any(addr in net for net in _HIJACK_NETS)
+
+
+def _unique_ips(candidates: list[str]) -> list[str]:
+    seen: list[str] = []
+    for ip in candidates:
+        ip = (ip or "").strip()
+        if ip and ip not in seen:
+            seen.append(ip)
+    return seen
+
+
+def _doh_lookup(host: str) -> list[str]:
+    found: list[str] = []
+    for template in _DOH_URLS:
+        try:
+            request = urllib.request.Request(
+                template.format(host=host),
+                headers={"Accept": "application/dns-json"},
+            )
+            with urllib.request.urlopen(request, timeout=10) as response:
+                payload = json.loads(response.read().decode("utf-8"))
+            for answer in payload.get("Answer") or []:
+                if int(answer.get("type") or 0) == 1 and answer.get("data"):
+                    ip = str(answer["data"]).strip()
+                    if ip and not ip_dns_hijacked(ip):
+                        found.append(ip)
+            if found:
+                return _unique_ips(found)
+        except Exception:  # noqa: BLE001 — try the next resolver
+            continue
+    return _unique_ips(found)
+
+
+def resolve_smtp_targets(host: str) -> list[str]:
+    """Prefer real IPv4s. Skip WARP fake IPs that black-hole SMTP."""
+    dns_ips: list[str] = []
+    try:
+        for item in socket.getaddrinfo(host, None, family=socket.AF_INET, type=socket.SOCK_STREAM):
+            dns_ips.append(item[4][0])
+    except OSError:
+        pass
+    usable = [ip for ip in _unique_ips(dns_ips) if not ip_dns_hijacked(ip)]
+    if usable:
+        return usable
+    doh_ips = _doh_lookup(host)
+    if doh_ips:
+        return doh_ips
+    return _unique_ips(dns_ips) or [host]
+
+
+def _connect_smtp(host: str, port: int, timeout: int = 30) -> smtplib.SMTP:
+    errors: list[str] = []
+    context = ssl.create_default_context()
+    for target in resolve_smtp_targets(host):
+        smtp: smtplib.SMTP | None = None
+        try:
+            smtp = smtplib.SMTP(timeout=timeout)
+            smtp._host = host
+            code, _msg = smtp.connect(target, port)
+            if code >= 400:
+                raise smtplib.SMTPConnectError(code, "connect refused")
+            smtp.starttls(context=context)
+            smtp.ehlo()
+            return smtp
+        except Exception as exc:  # noqa: BLE001 — try next IP / then SMTPS
+            errors.append(f"{target}:{port} {type(exc).__name__}")
+            if smtp is not None:
+                try:
+                    smtp.close()
+                except Exception:  # noqa: BLE001
+                    pass
+    for target in resolve_smtp_targets(host):
+        smtp = None
+        try:
+            smtp = smtplib.SMTP_SSL(timeout=timeout, context=context)
+            smtp._host = host
+            smtp.connect(target, 465)
+            smtp.ehlo()
+            return smtp
+        except Exception as exc:  # noqa: BLE001
+            errors.append(f"{target}:465 {type(exc).__name__}")
+            if smtp is not None:
+                try:
+                    smtp.close()
+                except Exception:  # noqa: BLE001
+                    pass
+    raise RuntimeError("SMTP 連不上 " + host + "：" + "; ".join(errors[:6]))
+
+
 def send_report(subject: str, markdown: str, default_to: str = "") -> str:
     cfg = require_email_ready(default_to)
 
@@ -100,8 +207,13 @@ def send_report(subject: str, markdown: str, default_to: str = "") -> str:
     message.attach(MIMEText(markdown, "plain", "utf-8"))
     message.attach(MIMEText(html, "html", "utf-8"))
 
-    with smtplib.SMTP(cfg["host"], int(cfg["port"]), timeout=30) as smtp:
-        smtp.starttls()
+    smtp = _connect_smtp(cfg["host"], int(cfg["port"]))
+    try:
         smtp.login(cfg["from"], cfg["password"])
         smtp.sendmail(cfg["from"], [cfg["to"]], message.as_string())
+    finally:
+        try:
+            smtp.quit()
+        except Exception:  # noqa: BLE001
+            smtp.close()
     return cfg["to"]

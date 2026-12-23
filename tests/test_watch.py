@@ -242,6 +242,39 @@ class EmailTests(unittest.TestCase):
                 require_email_ready()
         self.assertIn("GMAIL_APP_PASSWORD", str(ctx.exception))
 
+    def test_warp_dns_is_hijacked(self):
+        from emailer import ip_dns_hijacked
+
+        self.assertTrue(ip_dns_hijacked("198.18.128.5"))
+        self.assertTrue(ip_dns_hijacked("198.19.0.1"))
+        self.assertFalse(ip_dns_hijacked("142.251.111.109"))
+        self.assertFalse(ip_dns_hijacked("smtp.gmail.com"))
+
+    def test_resolve_smtp_targets_skips_warp_and_uses_doh(self):
+        from unittest.mock import patch
+        from emailer import resolve_smtp_targets
+
+        fake_addrinfo = [
+            (0, 0, 0, "", ("198.18.128.5", 0)),
+        ]
+        doh = json.dumps(
+            {"Answer": [{"type": 1, "data": "142.251.111.109"}]}
+        ).encode("utf-8")
+
+        class FakeResponse:
+            def read(self):
+                return doh
+
+            def __enter__(self):
+                return self
+
+            def __exit__(self, *args):
+                return False
+
+        with patch("emailer.socket.getaddrinfo", return_value=fake_addrinfo):
+            with patch("emailer.urllib.request.urlopen", return_value=FakeResponse()):
+                self.assertEqual(resolve_smtp_targets("smtp.gmail.com"), ["142.251.111.109"])
+
 
 class XimenTests(unittest.TestCase):
     def test_override_self_sale_two_bed(self):
